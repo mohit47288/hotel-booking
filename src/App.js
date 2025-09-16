@@ -39,6 +39,7 @@ export default function App() {
       ],
       phone: "+919123456789",
       dayPrice: "₹5,500",
+    
       nightPrice: "₹6,999",
       ratings: [],
     },
